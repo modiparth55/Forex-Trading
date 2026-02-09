@@ -1,0 +1,17 @@
+node_modules
+npm-debug.log
+vendor
+.git
+.gitignore
+README.md
+.env
+.env.backup
+.phpunit.result.cache
+Dockerfile
+.dockerignore
+storage/app/public
+storage/framework/cache
+storage/framework/sessions
+storage/framework/testing
+storage/framework/views
+storage/logs
